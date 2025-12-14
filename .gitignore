@@ -1,0 +1,13 @@
+frontend/node_modules
+frontend/dist
+
+frontend/.env
+frontend/.env.local
+ai_layer/.env
+
+.DS_Store
+
+npm-debug.log
+yarn-error.log
+
+coverage

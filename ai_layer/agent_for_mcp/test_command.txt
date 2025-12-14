@@ -1,0 +1,1 @@
+uv run mcp install .\test_mcp_demo.py
