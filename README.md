@@ -227,3 +227,7 @@ React/Vite SPA → FastAPI backend → LangGraph multi-agent workflow (Gemini LL
 See internal working of agent [here](https://cloud.langfuse.com/project/cmj19n92601csad07klmr40ub/traces/326d1c8c048f4b029ee7fc5a83c5f231?observation=trace-326d1c8c048f4b029ee7fc5a83c5f231&timestamp=2025-12-11T10%3A10%3A53.020Z).
 
 Note: When trace was registered, we had critic fanout non-llm node, but now it is removed. 
+
+### Run Project
+```uvicorn backend.main:app --port 8000 --reload```
+```cd frontend && npm install && npm run dev```
